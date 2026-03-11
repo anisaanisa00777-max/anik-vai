@@ -1,0 +1,12 @@
+{
+  "settings": {
+    "all_off": false
+  },
+  "authorized_users": [
+    {
+      "id": "user_001",
+      "expiry": "2027-03-09",
+      "status": "active"
+    }
+  ]
+}
